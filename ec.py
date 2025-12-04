@@ -52,6 +52,8 @@ def main():
         V_new, E_new, R_new, S_new = concatenation(V1, V2, E1, E2, R1, R2, S1, S2)
     elif "--kleene" in args:
         V_new, E_new, R_new, S_new = kleene(V1, E1, R1, S1)
+    else:
+        print("Please enter a valid flag: --union, --concatenation, or --kleene\n")
 
     print("Here is the new CFG:")
     print_func(V_new, E_new, R_new, S_new)
